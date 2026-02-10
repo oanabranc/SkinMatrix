@@ -1,0 +1,610 @@
+[
+  {
+    "name": "CeraClean Gel Cleanser 200ml",
+    "priceRon": 45,
+    "category": "cleanser",
+    "skinTypes": ["sensibil", "uscat", "normal", "deshidratat"],
+    "concerns": ["bariera afectata", "uscaciune", "sensibilitate", "iritatie"],
+    "conditions": ["dermatita atopica (suport)", "eczema (suport)"],
+    "ingredients": ["ceramide", "glicerina", "pantenol"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "curatare blanda, fara frecare; clateste cu apa calduta" },
+    "details": "Gel de curatare bland cu ceramide si agenti hidratanti pentru sustinerea barierei pielii. Recomandat pentru ten uscat, sensibil sau deshidratat, cu senzatie de 'strangere' dupa spalare. Util ca suport in piele reactivă si uscata, inclusiv in dermatita atopica/eczema (suport, nu tratament medicamentos). Curata fara sa agreseze, pregatind pielea pentru serum si crema reparatoare."
+  },
+  {
+    "name": "Purify Foam Cleanser 150ml",
+    "priceRon": 39,
+    "category": "cleanser",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["exces sebum", "pori dilatati", "luciu", "cosuri", "puncte negre"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["zinc", "surfactanti blanzi"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "evita supracuratarea; daca usuca, redu la 1x/zi" },
+    "details": "Spuma de curatare pentru ten mixt/gras, ajuta la reducerea excesului de sebum si la aspectul porilor dilatati. Recomandata pentru ten cu cosuri, puncte negre si comedoane (acnee vulgara usoara-moderata). Curata fara a lasa film gras si poate fi folosita dimineata si seara. Daca apare uscaciune sau iritatie, alterneaza cu un cleanser bland si foloseste crema hidratanta non-comedogenica."
+  },
+  {
+    "name": "Micellar Water Sensitive 400ml",
+    "priceRon": 29,
+    "category": "cleanser",
+    "skinTypes": ["sensibil", "normal", "uscat"],
+    "concerns": ["sensibilitate", "roseata", "iritatie", "demachiere"],
+    "conditions": ["rozacee (suport)", "dermatita de contact (suport)"],
+    "ingredients": ["micelii", "glicerina"],
+    "usage": { "time": ["PM"], "frequency": "zilnic", "notes": "demachiere; ideal urmat de clatire usoara sau cleanser bland" },
+    "details": "Apa micelara fara parfum pentru demachiere delicata, potrivita pentru piele sensibila si reactiva. Ajuta la indepartarea machiajului, impuritatilor si SPF-ului fara frecare agresiva. Recomandata ca suport pentru ten predispus la roseata (inclusiv rozacee) sau iritatii. Pentru rezultate mai bune si pentru a reduce reziduurile, poti clati usor sau continua cu un cleanser bland."
+  },
+  {
+    "name": "Oil Cleanse Balm 100ml",
+    "priceRon": 55,
+    "category": "cleanser",
+    "skinTypes": ["normal", "uscat", "mixt", "gras"],
+    "concerns": ["demachiere", "SPF", "textura", "puncte negre (suport)"],
+    "conditions": ["comedoane (suport)"],
+    "ingredients": ["uleiuri emoliente", "emulsifianti"],
+    "usage": { "time": ["PM"], "frequency": "zilnic", "notes": "primul pas (double cleanse); maseaza 30-60s, emulsioneaza" },
+    "details": "Balm demachiant pe baza de ulei, ideal pentru indepartarea SPF-ului si a machiajului rezistent. Potrivit pentru toate tipurile de ten atunci cand este urmat de un al doilea cleanser. Ajuta la dizolvarea impuritatilor si a sebumului oxidat, fiind util ca suport pentru puncte negre si comedoane. Nu ar trebui sa lase pielea uscata daca este clatit corect si urmat de un gel/foam cleanser."
+  },
+  {
+    "name": "Hydra Clean Lotion 200ml",
+    "priceRon": 42,
+    "category": "cleanser",
+    "skinTypes": ["uscat", "sensibil", "deshidratat"],
+    "concerns": ["uscaciune", "bariera afectata", "sensibilitate"],
+    "conditions": ["eczema (suport)", "dermatita atopica (suport)"],
+    "ingredients": ["glicerina", "pantenol", "lipide emoliente"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "curatare fara spuma; potrivit iarna" },
+    "details": "Lotiune de curatare hidratanta, potrivita pentru piele uscata si deshidratata care se irita usor. Sustine bariera pielii si reduce senzatia de disconfort dupa spalare. Utila ca suport pentru piele cu tendinta atopica/eczema, in special in sezon rece sau dupa tratamente care usuca (ex: exfolianti). Se foloseste ca cleanser principal sau in alternanta cu un gel bland."
+  },
+
+  {
+    "name": "Toner Hydrating HA 200ml",
+    "priceRon": 49,
+    "category": "toner",
+    "skinTypes": ["deshidratat", "uscat", "normal", "mixt"],
+    "concerns": ["deshidratare", "linii fine de deshidratare", "disconfort"],
+    "conditions": [],
+    "ingredients": ["acid hialuronic", "glicerina", "beta-glucan"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "aplica pe piele usor umeda; sigileaza cu crema" },
+    "details": "Toner hidratant cu acid hialuronic pentru cresterea nivelului de hidratare si reducerea aspectului de piele 'stransa'. Recomandat pentru ten deshidratat, cu linii fine accentuate si textura aspra. Functioneaza bine sub seruri si creme, mai ales cand este aplicat pe piele usor umeda. Ideal in rutina de dimineata si seara, urmat de o crema care sigileaza hidratarea."
+  },
+  {
+    "name": "Toner Calming Centella 200ml",
+    "priceRon": 52,
+    "category": "toner",
+    "skinTypes": ["sensibil", "normal", "mixt"],
+    "concerns": ["roseata", "iritatie", "sensibilitate", "inflamatie"],
+    "conditions": ["rozacee (suport)", "dermatita de contact (suport)"],
+    "ingredients": ["centella asiatica", "madecassoside", "pantenol"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "ideal dupa curatare; poate fi folosit si ca compresa locala" },
+    "details": "Toner calmant cu centella asiatica si madecassoside, formulat pentru reducerea rosetii si a senzatiei de piele iritata. Recomandat pentru ten sensibil, reactiv, cu inflamatie sau roseata (inclusiv suport pentru rozacee). Ajuta la confort si la pregatirea pielii pentru seruri. Poate fi aplicat in straturi subtiri pentru hidratare suplimentara."
+  },
+  {
+    "name": "Toner Pore Control 200ml",
+    "priceRon": 46,
+    "category": "toner",
+    "skinTypes": ["mixt", "gras"],
+    "concerns": ["pori dilatati", "exces sebum", "luciu", "textura neuniforma"],
+    "conditions": ["acnee vulgara (suport)", "comedoane (suport)"],
+    "ingredients": ["niacinamide", "extract de ceai verde"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "foloseste SPF; evita combinarea cu prea multi activi iritanti" },
+    "details": "Toner echilibrant cu niacinamide pentru controlul sebumului si aspectul porilor. Potrivit pentru ten mixt/gras cu luciu, textura neuniforma si tendinta acneica. Ajuta la uniformizarea aspectului pielii si poate sustine reducerea petelor post-acnee in timp. Se aplica dupa curatare, apoi urmeaza seruri si crema."
+  },
+
+  {
+    "name": "Serum Niacinamide 10% 30ml",
+    "priceRon": 58,
+    "category": "serum",
+    "skinTypes": ["gras", "mixt", "sensibil"],
+    "concerns": ["exces sebum", "pori dilatati", "pete post-acnee", "textura", "inflamatie"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["niacinamide", "zinc PCA"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "introdu treptat daca pielea e sensibila; SPF dimineata" },
+    "details": "Serum cu niacinamide 10% si zinc PCA pentru reglarea sebumului, reducerea porilor si estomparea petelor post-acnee. Recomandat pentru ten gras/mixt, predispus la acnee (acnee vulgara) si comedoane. Ajuta la calmarea inflamatiei si uniformizarea texturii. Se foloseste dupa curatare, inainte de crema. Necesita SPF dimineata."
+  },
+  {
+    "name": "Serum Hyaluronic Acid 2% 30ml",
+    "priceRon": 54,
+    "category": "serum",
+    "skinTypes": ["deshidratat", "uscat", "normal", "mixt", "gras"],
+    "concerns": ["deshidratare", "linii fine", "disconfort", "bariera afectata (suport)"],
+    "conditions": [],
+    "ingredients": ["acid hialuronic", "glicerina", "beta-glucan"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "aplica pe piele umeda; sigileaza cu crema" },
+    "details": "Serum hidratant cu acid hialuronic pentru cresterea nivelului de apa in piele si reducerea aspectului tern. Potrivit pentru toate tipurile de ten, inclusiv ten gras deshidratat. Ajuta la diminuarea liniilor fine de deshidratare si imbunatateste confortul pielii. Se aplica dupa toner, pe piele usor umeda, apoi se sigileaza cu o crema hidratanta."
+  },
+  {
+    "name": "Serum Vitamin C 15% 30ml",
+    "priceRon": 79,
+    "category": "serum",
+    "skinTypes": ["normal", "mixt", "gras"],
+    "concerns": ["pete pigmentare", "ten tern", "luminozitate", "antioxidant"],
+    "conditions": ["hiperpigmentare", "melasma (suport)"],
+    "ingredients": ["vitamina C", "ferulic (suport)", "vitamina E (suport)"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "foloseste SPF; evita daca te irita, redu frecventa" },
+    "details": "Serum antioxidant cu vitamina C 15% pentru luminozitate si uniformizarea nuantei pielii. Recomandat pentru ten tern, pete pigmentare si urme post-acnee. Ajuta la protectie antioxidanta impotriva factorilor externi si poate sustine productia de colagen (anti-age). Se foloseste dimineata, urmat obligatoriu de protectie solara SPF."
+  },
+  {
+    "name": "Serum Azelaic Acid 10% 30ml",
+    "priceRon": 75,
+    "category": "serum",
+    "skinTypes": ["sensibil", "mixt", "gras", "normal"],
+    "concerns": ["roseata", "cosuri", "pete post-acnee", "textura", "inflamatie"],
+    "conditions": ["rozacee (suport)", "acnee vulgara", "hiperpigmentare post-inflamatorie"],
+    "ingredients": ["acid azelaic"],
+    "usage": { "time": ["PM", "AM"], "frequency": "zilnic sau 3-5 ori/saptamana", "notes": "introdu treptat; SPF dimineata" },
+    "details": "Serum cu acid azelaic 10% pentru reducerea rosetii, calmarea inflamatiei si sustinerea pielii predispuse la acnee. Recomandat pentru ten sensibil, cu roseata (suport pentru rozacee) si pete post-acnee (hiperpigmentare post-inflamatorie). Poate ajuta la textura neuniforma si cosuri. Se poate folosi seara sau dimineata, cu SPF."
+  },
+  {
+    "name": "Serum Retinol 0.3% 30ml",
+    "priceRon": 92,
+    "category": "serum",
+    "skinTypes": ["normal", "mixt", "gras"],
+    "concerns": ["riduri fine", "textura", "pori", "pete post-acnee"],
+    "conditions": ["acnee vulgara (suport)", "fotoimbatranire"],
+    "ingredients": ["retinol", "squalane (suport)", "vitamina E (suport)"],
+    "usage": { "time": ["PM"], "frequency": "2-3 ori/saptamana la inceput", "notes": "creste treptat; evita in sarcina; SPF obligatoriu" },
+    "details": "Serum cu retinol 0.3% pentru imbunatatirea texturii pielii, reducerea ridurilor fine si sustinerea porilor. Potrivit pentru ten normal/mixt/gras si pentru urme post-acnee. Introdu treptat (2-3 ori/saptamana), deoarece poate produce iritatie, uscaciune sau descuamare. Folosire doar seara. Protectia solara SPF este obligatorie dimineata."
+  },
+  {
+    "name": "Serum Retinal 0.05% 30ml",
+    "priceRon": 110,
+    "category": "serum",
+    "skinTypes": ["mixt", "gras", "normal"],
+    "concerns": ["acnee", "textura", "pori", "riduri fine"],
+    "conditions": ["acnee vulgara", "fotoimbatranire"],
+    "ingredients": ["retinal", "ceramide (suport)", "pantenol (suport)"],
+    "usage": { "time": ["PM"], "frequency": "2-4 ori/saptamana la inceput", "notes": "mai potent decat retinol; SPF obligatoriu; evita in sarcina" },
+    "details": "Serum cu retinal 0.05%, activ retinoid eficient pentru textura, pori si ten predispus la acnee. Este considerat mai potent decat retinol, deci se introduce treptat. Recomandat pentru acnee, comedoane, textura neuniforma si semne fine de imbatranire. Folosire seara, urmat de crema reparatoare. Protectia solara dimineata este obligatorie."
+  },
+  {
+    "name": "Serum Peptides Firming 30ml",
+    "priceRon": 95,
+    "category": "serum",
+    "skinTypes": ["normal", "uscat", "mixt"],
+    "concerns": ["fermitate", "elasticitate", "riduri fine", "anti-age"],
+    "conditions": ["fotoimbatranire (suport)"],
+    "ingredients": ["peptide", "acid hialuronic (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "compatibil cu majoritatea activilor; SPF dimineata" },
+    "details": "Serum cu peptide pentru fermitate si elasticitate, potrivit pentru rutina anti-age. Ajuta la aspectul ridurilor fine si la imbunatatirea texturii pielii. Recomandat pentru ten normal/uscat/mixt care doreste preventie sau sustinere anti-imbatranire. Se foloseste dimineata si/sau seara, urmat de crema. Protejarea cu SPF ziua sustine rezultatele."
+  },
+  {
+    "name": "Serum Ceramide Repair 30ml",
+    "priceRon": 88,
+    "category": "serum",
+    "skinTypes": ["sensibil", "uscat", "deshidratat"],
+    "concerns": ["bariera afectata", "iritatie", "uscaciune", "sensibilitate"],
+    "conditions": ["eczema (suport)", "dermatita atopica (suport)"],
+    "ingredients": ["ceramide", "cholesterol (suport)", "acizi grasi (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "ideal dupa exfoliere/retinoizi; reduce disconfortul" },
+    "details": "Serum reparator cu ceramide pentru sustinerea barierei pielii si reducerea iritatiei. Recomandat pentru piele uscata, sensibila, deshidratata, inclusiv ca suport in dermatita atopica/eczema. Ajuta la reducerea senzatiei de usturime, uscaciune si descuamare. Se foloseste zilnic, in special dupa activi (retinoizi, acizi) sau in perioade de sensibilizare."
+  },
+  {
+    "name": "Serum Tranexamic 5% 30ml",
+    "priceRon": 89,
+    "category": "serum",
+    "skinTypes": ["normal", "mixt", "gras", "uscat"],
+    "concerns": ["pete", "melasma", "hiperpigmentare", "uniformizare"],
+    "conditions": ["melasma (suport)", "hiperpigmentare post-inflamatorie"],
+    "ingredients": ["acid tranexamic", "niacinamide (suport)"],
+    "usage": { "time": ["PM", "AM"], "frequency": "zilnic sau 3-5 ori/saptamana", "notes": "SPF obligatoriu; rezultate in 8-12 saptamani" },
+    "details": "Serum cu acid tranexamic 5% pentru estomparea petelor, melasmei si hiperpigmentarii post-inflamatorii. Potrivit pentru majoritatea tipurilor de ten. Functioneaza bine in rutine de uniformizare a nuantei, impreuna cu SPF si ingrediente antioxidante. Se aplica seara sau dimineata, dar protectia solara este obligatorie."
+  },
+  {
+    "name": "Serum Alpha Arbutin 2% 30ml",
+    "priceRon": 72,
+    "category": "serum",
+    "skinTypes": ["normal", "mixt", "uscat"],
+    "concerns": ["pete", "hiperpigmentare", "uniformizare", "urme post-acnee"],
+    "conditions": ["hiperpigmentare", "pete post-inflamatorii"],
+    "ingredients": ["alpha arbutin"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "SPF dimineata; combina cu vitamina C sau tranexamic" },
+    "details": "Serum cu alpha arbutin 2% pentru pete pigmentare si uniformizarea tonului pielii. Recomandat pentru urme post-acnee si hiperpigmentare. Actioneaza bland si poate fi integrat in rutina zilnica. Functioneaza bine cu protectie solara si antioxidanti. Se aplica dupa toner, urmat de crema; SPF obligatoriu dimineata."
+  },
+  {
+    "name": "Serum Panthenol B5 30ml",
+    "priceRon": 60,
+    "category": "serum",
+    "skinTypes": ["sensibil", "uscat", "deshidratat", "normal"],
+    "concerns": ["iritatie", "calmare", "bariera afectata", "roseata"],
+    "conditions": ["dermatita de contact (suport)", "piele sensibilizata"],
+    "ingredients": ["panthenol (B5)", "allantoin (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "excelent dupa acizi/retinoizi; reduce usturimea" },
+    "details": "Serum calmant cu panthenol (vitamina B5) pentru reducerea iritatiei si sustinerea repararii barierei. Recomandat pentru piele sensibilizata, cu roseata, usturime sau dupa exfoliere/retinoizi. Ajuta la confort si la reducerea descuamarii. Se poate folosi dimineata si seara, urmat de o crema reparatoare."
+  },
+  {
+    "name": "Serum Tea Tree 30ml",
+    "priceRon": 57,
+    "category": "serum",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["cosuri", "inflamatie", "exces sebum"],
+    "conditions": ["acnee vulgara"],
+    "ingredients": ["tea tree", "extracte antibacteriene (suport)"],
+    "usage": { "time": ["PM"], "frequency": "local sau 3-5 ori/saptamana", "notes": "poate irita; evita pe ten sensibil; SPF ziua" },
+    "details": "Serum cu tea tree pentru ten gras/mixt, orientat spre reducerea cosurilor si a inflamatiei. Potrivit pentru acnee vulgara usoara, mai ales ca aplicare locala (spot) pe imperfectiuni. Poate fi iritant pentru ten sensibil sau rozacee, de aceea se introduce treptat si se foloseste preferabil seara. Foloseste crema hidratanta si SPF ziua."
+  },
+
+  {
+    "name": "Exfoliant BHA 2% 100ml",
+    "priceRon": 85,
+    "category": "exfoliant",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["puncte negre", "pori infundati", "acnee", "textura"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["acid salicilic (BHA)"],
+    "usage": { "time": ["PM"], "frequency": "2-3 ori/saptamana", "notes": "nu combina in aceeasi seara cu retinoizi; SPF obligatoriu" },
+    "details": "Exfoliant cu acid salicilic 2% (BHA) pentru pori infundati, puncte negre si comedoane. Recomandat pentru ten gras/mixt predispus la acnee vulgara. Ajuta la curatarea porilor in profunzime si la netezirea texturii. Se foloseste seara, de 2-3 ori pe saptamana, cu hidratare buna. Protectia solara dimineata este obligatorie."
+  },
+  {
+    "name": "Exfoliant AHA 8% 100ml",
+    "priceRon": 88,
+    "category": "exfoliant",
+    "skinTypes": ["normal", "mixt"],
+    "concerns": ["textura", "pete", "ten tern", "linii fine"],
+    "conditions": ["hiperpigmentare (suport)", "fotoimbatranire (suport)"],
+    "ingredients": ["acid glicolic", "acid lactic"],
+    "usage": { "time": ["PM"], "frequency": "1-2 ori/saptamana", "notes": "poate irita; SPF obligatoriu; evita pe ten foarte sensibil" },
+    "details": "Exfoliant AHA 8% (glicolic/lactic) pentru netezirea texturii, luminozitate si estomparea petelor. Recomandat pentru ten normal/mixt cu aspect tern si urme pigmentare. Se foloseste seara, 1-2 ori pe saptamana, urmat de hidratare. Nu combina in aceeasi seara cu retinoizi. SPF obligatoriu dimineata."
+  },
+  {
+    "name": "Exfoliant PHA Gentle 100ml",
+    "priceRon": 80,
+    "category": "exfoliant",
+    "skinTypes": ["sensibil", "normal", "uscat"],
+    "concerns": ["textura", "sensibilitate", "roseata (suport)", "exfoliere blanda"],
+    "conditions": ["rozacee (suport)", "piele reactiva"],
+    "ingredients": ["PHA (gluconolactone)"],
+    "usage": { "time": ["PM"], "frequency": "1-3 ori/saptamana", "notes": "exfoliere blanda; SPF obligatoriu" },
+    "details": "Exfoliant bland cu PHA pentru piele sensibila si reactiva. Ajuta la netezirea texturii fara iritatie intensa, fiind o optiune pentru ten predispus la roseata (suport pentru rozacee). Se foloseste seara, de 1-3 ori pe saptamana, urmat de crema calmanta. Protectia solara este importanta chiar si cu exfolianti blanzi."
+  },
+
+  {
+    "name": "Mask Clay Detox 75ml",
+    "priceRon": 48,
+    "category": "mask",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["exces sebum", "pori", "puncte negre", "luciu"],
+    "conditions": ["acnee (suport)", "comedoane (suport)"],
+    "ingredients": ["argila", "zinc (suport)"],
+    "usage": { "time": ["PM"], "frequency": "1-2 ori/saptamana", "notes": "nu lasa sa se usuce complet; hidrateaza dupa" },
+    "details": "Masca cu argila pentru absorbtia sebumului si curatarea porilor. Recomandata pentru ten mixt/gras cu luciu, pori incarcati si puncte negre. Poate sustine rutina pentru acnee si comedoane (suport). Foloseste 1-2 ori pe saptamana si hidrateaza dupa aplicare pentru a evita uscarea excesiva."
+  },
+  {
+    "name": "Mask Hydrating Overnight 75ml",
+    "priceRon": 62,
+    "category": "mask",
+    "skinTypes": ["uscat", "deshidratat", "normal"],
+    "concerns": ["hidratare", "uscaciune", "bariera afectata"],
+    "conditions": [],
+    "ingredients": ["ceramide", "acid hialuronic", "squalane"],
+    "usage": { "time": ["PM"], "frequency": "1-3 ori/saptamana", "notes": "aplica strat subtire ca ultima etapa; dimineata curata bland" },
+    "details": "Masca de noapte pentru hidratare intensa si sustinerea barierei pielii. Recomandata pentru ten uscat/deshidratat, cu senzatie de piele aspra sau care 'trage'. Ajuta la confort peste noapte si poate reduce descuamarea. Se aplica ca ultim pas al rutinei de seara, de 1-3 ori pe saptamana."
+  },
+  {
+    "name": "Mask Soothing Aloe 75ml",
+    "priceRon": 41,
+    "category": "mask",
+    "skinTypes": ["sensibil", "normal", "mixt"],
+    "concerns": ["calmare", "roseata", "iritatie", "dupa soare"],
+    "conditions": ["arsuri solare usoare (suport)", "piele iritata"],
+    "ingredients": ["aloe vera", "pantenol (suport)"],
+    "usage": { "time": ["PM"], "frequency": "la nevoie", "notes": "ideala dupa expunere la soare; evita daca ustura" },
+    "details": "Masca calmanta cu aloe vera pentru reducerea rosetii si a iritatiei, utila dupa expunere la soare sau dupa epilare/proceduri usoare. Recomandata pentru ten sensibil si reactiv. Poate aduce confort in piele iritata si deshidratata. Se foloseste la nevoie, apoi se aplica crema hidratanta."
+  },
+
+  {
+    "name": "Moisturizer Light Gel 50ml",
+    "priceRon": 59,
+    "category": "moisturizer",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["hidratare usoara", "luciu", "non-comedogenic", "pori"],
+    "conditions": ["acnee (suport)"],
+    "ingredients": ["glicerina", "niacinamide (suport)", "aloe (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "potrivita sub SPF; nu incarca porii" },
+    "details": "Crema gel usoara pentru ten gras/mixt, oferind hidratare fara incarcare si fara senzatie grasa. Potrivita pentru piele predispusa la acnee (suport), pori vizibili si luciu. Ajuta la mentinerea echilibrului si este buna ca baza sub protectie solara sau machiaj."
+  },
+  {
+    "name": "Moisturizer Barrier Cream 50ml",
+    "priceRon": 69,
+    "category": "moisturizer",
+    "skinTypes": ["sensibil", "uscat", "deshidratat"],
+    "concerns": ["bariera afectata", "iritatie", "uscaciune", "sensibilitate"],
+    "conditions": ["eczema (suport)", "dermatita atopica (suport)"],
+    "ingredients": ["ceramide", "pantenol", "cholesterol (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "excelenta dupa retinoizi/acizi; reduce disconfortul" },
+    "details": "Crema reparatoare pentru bariera pielii cu ceramide si pantenol, potrivita pentru ten sensibil si uscat. Ajuta la reducerea iritatiei si a descuamarii, inclusiv ca suport in eczema/dermatita atopica. Se foloseste zilnic, dimineata si seara, mai ales in perioade cu sensibilizare sau dupa activi."
+  },
+  {
+    "name": "Moisturizer Rich Cream 50ml",
+    "priceRon": 72,
+    "category": "moisturizer",
+    "skinTypes": ["uscat", "foarte uscat"],
+    "concerns": ["uscaciune severa", "descumare", "lipsa confort"],
+    "conditions": ["eczema (suport)"],
+    "ingredients": ["unt de shea", "squalane", "ceramide (suport)"],
+    "usage": { "time": ["PM", "AM"], "frequency": "zilnic", "notes": "foloseste cantitate mica; poate fi prea bogata pentru ten gras" },
+    "details": "Crema nutritiva bogata pentru ten uscat sau foarte uscat, cu tendinta de descuamare. Sustine confortul pielii si reduce senzatia de piele aspra. Poate fi utila ca suport in perioade de eczema uscata. Se aplica dimineata si/sau seara, in strat potrivit nevoilor."
+  },
+  {
+    "name": "Moisturizer Oil-Free 50ml",
+    "priceRon": 63,
+    "category": "moisturizer",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["hidratare fara ulei", "acnee", "luciu", "pori"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["glicerina", "niacinamide (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "potrivita cu tratamente anti-acnee; foloseste SPF ziua" },
+    "details": "Crema hidratanta oil-free pentru ten gras/mixt, potrivita in rutina pentru acnee vulgara si comedoane. Ajuta la hidratare fara sa incarce porii si poate sustine echilibrul sebumului. Recomandata cand folosesti activi care usuca (BHA, retinoizi) pentru a evita deshidratarea."
+  },
+  {
+    "name": "Moisturizer SPF30 Day 50ml",
+    "priceRon": 79,
+    "category": "moisturizer",
+    "skinTypes": ["normal", "mixt", "uscat"],
+    "concerns": ["hidratare", "protectie UV", "anti-age (suport)"],
+    "conditions": ["fotoimbatranire (suport)", "hiperpigmentare (suport)"],
+    "ingredients": ["filtre UV SPF30", "glicerina"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "reaplica daca stai afara; poate necesita un SPF separat pentru protectie maxima" },
+    "details": "Crema de zi cu SPF30 pentru hidratare si protectie UV. Ajuta la prevenirea fotoimbatranirii si sustine reducerea petelor prin protectie solara constanta. Recomandata pentru rutina de dimineata. Pentru expunere prelungita la soare, este indicata reaplicarea sau folosirea unui SPF50 dedicat."
+  },
+
+  {
+    "name": "Sunscreen SPF50 Fluid 50ml",
+    "priceRon": 85,
+    "category": "sunscreen",
+    "skinTypes": ["normal", "mixt", "gras"],
+    "concerns": ["protectie UV", "pete", "anti-age", "post-acnee"],
+    "conditions": ["hiperpigmentare (suport)", "melasma (suport)", "fotoimbatranire (suport)"],
+    "ingredients": ["filtre UV SPF50"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "reaplica la 2-3 ore cand esti afara; esential cu retinoizi/acizi" },
+    "details": "Protectie solara SPF50 cu textura fluida, potrivita pentru utilizare zilnica. Ajuta la prevenirea petelor si a fotoimbatranirii si este esentiala in rutine cu vitamina C, acizi sau retinoizi. Recomandata pentru ten normal/mixt/gras datorita finish-ului usor. Reaplica in cazul expunerii la soare."
+  },
+  {
+    "name": "Sunscreen SPF50 Mineral 50ml",
+    "priceRon": 92,
+    "category": "sunscreen",
+    "skinTypes": ["sensibil", "uscat", "normal"],
+    "concerns": ["protectie UV", "sensibilitate", "roseata", "post-proceduri"],
+    "conditions": ["rozacee (suport)", "dermatita de contact (suport)"],
+    "ingredients": ["zinc oxide", "titanium dioxide"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "pot lasa usoare urme albe; reaplica la expunere" },
+    "details": "Protectie solara minerală SPF50 pe baza de zinc oxide, potrivita pentru ten sensibil si reactiv. Utila ca suport pentru piele cu roseata (rozacee) sau dupa proceduri cand pielea este sensibilizata. Ofera protectie fizica; poate lasa urme albe in functie de nuanta pielii. Reaplicarea este importanta la expunere."
+  },
+  {
+    "name": "Sunscreen SPF50 Gel 50ml",
+    "priceRon": 88,
+    "category": "sunscreen",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["protectie UV", "finish mat", "pori", "luciu"],
+    "conditions": ["acnee (suport)"],
+    "ingredients": ["filtre UV SPF50"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "ideal sub machiaj; reaplica daca stai afara" },
+    "details": "Protectie solara SPF50 cu textura gel si finish mat, potrivita pentru ten gras/mixt cu luciu si pori vizibili. Ajuta la confort pe parcursul zilei si este potrivita sub machiaj. Esentiala in rutina anti-acnee si anti-pete, mai ales cand folosesti BHA/retinoizi."
+  },
+
+  {
+    "name": "Eye Cream Caffeine 15ml",
+    "priceRon": 55,
+    "category": "eye-care",
+    "skinTypes": ["normal", "mixt", "uscat"],
+    "concerns": ["cearcane", "pungi", "decongestionare"],
+    "conditions": [],
+    "ingredients": ["cafeina"],
+    "usage": { "time": ["AM"], "frequency": "zilnic", "notes": "aplica o cantitate mica; nu freca zona" },
+    "details": "Crema de ochi cu cafeina pentru aspectul de ochi obosit, pungi si cearcane vasculare. Ajuta la decongestionare si la un aspect mai odihnit. Se aplica dimineata, in cantitate mica, prin tapotare usoara."
+  },
+  {
+    "name": "Eye Cream Peptides 15ml",
+    "priceRon": 68,
+    "category": "eye-care",
+    "skinTypes": ["normal", "uscat"],
+    "concerns": ["riduri fine", "fermitate", "anti-age"],
+    "conditions": ["fotoimbatranire (suport)"],
+    "ingredients": ["peptide", "acid hialuronic (suport)"],
+    "usage": { "time": ["PM"], "frequency": "zilnic", "notes": "aplica seara; SPF ziua pentru zona ochilor" },
+    "details": "Crema de ochi cu peptide pentru fermitate si reducerea aspectului ridurilor fine. Recomandata pentru rutina anti-age, mai ales seara. Se aplica prin tapotare delicata si se combina cu protectie solara ziua pentru prevenirea fotoimbatranirii."
+  },
+  {
+    "name": "Lip Balm Repair 10g",
+    "priceRon": 19,
+    "category": "lip-care",
+    "skinTypes": ["toate"],
+    "concerns": ["buze crapate", "uscaciune", "bariera"],
+    "conditions": ["cheilita (suport)"],
+    "ingredients": ["lanolina (suport)", "ceramide (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "la nevoie", "notes": "aplica ori de cate ori simti buzele uscate" },
+    "details": "Balsam reparator pentru buze crapate si uscate, util mai ales iarna. Sustine bariera si reduce disconfortul. Poate fi folosit frecvent pe parcursul zilei si seara in strat mai gros."
+  },
+
+  {
+    "name": "Spot Treatment Benzoyl 2.5% 20g",
+    "priceRon": 44,
+    "category": "spot-treatment",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["cos inflamator", "acnee", "bacterii", "inflamatie"],
+    "conditions": ["acnee vulgara"],
+    "ingredients": ["peroxid de benzoil 2.5%"],
+    "usage": { "time": ["PM"], "frequency": "local, 1x/zi", "notes": "poate usca/irita; evita hainele (poate decolora)" },
+    "details": "Tratament local cu peroxid de benzoil 2.5% pentru cosuri inflamate si acnee. Ajuta la reducerea bacteriilor si a inflamatiei. Se aplica doar pe leziuni, preferabil seara. Poate usca pielea, deci e importanta hidratarea si introducerea treptata."
+  },
+  {
+    "name": "Spot Treatment Sulfur 10% 20g",
+    "priceRon": 39,
+    "category": "spot-treatment",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["cosuri", "sebum", "inflamatie"],
+    "conditions": ["acnee vulgara", "dermatita seboreica (suport)"],
+    "ingredients": ["sulf 10%"],
+    "usage": { "time": ["PM"], "frequency": "local, 3-5 ori/saptamana", "notes": "poate usca; evita zona foarte sensibila" },
+    "details": "Tratament local cu sulf 10% pentru cosuri si exces de sebum. Poate fi util ca suport si in zone cu tendinta seboreica. Se aplica pe zonele problematice, de preferat seara. Poate usca, deci foloseste crema hidratanta si nu aplica pe piele iritata."
+  },
+  {
+    "name": "Spot Treatment Salicylic Gel 15ml",
+    "priceRon": 36,
+    "category": "spot-treatment",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["puncte negre", "pori infundati", "cosuri"],
+    "conditions": ["comedoane", "acnee vulgara"],
+    "ingredients": ["acid salicilic (BHA)"],
+    "usage": { "time": ["PM"], "frequency": "local, la nevoie", "notes": "nu combina cu multi acizi in aceeasi seara; SPF" },
+    "details": "Gel local cu BHA pentru pori infundati, puncte negre si cosuri incipiente. Recomandat pentru ten gras/mixt predispus la comedoane. Se aplica pe zonele cu probleme, preferabil seara. Hidratarea si SPF sunt importante pentru a evita iritatia."
+  },
+
+  {
+    "name": "Cleanser Anti-Acne Salicylic 150ml",
+    "priceRon": 49,
+    "category": "cleanser",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["acnee", "pori", "puncte negre", "sebum"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["acid salicilic (BHA)", "zinc (suport)"],
+    "usage": { "time": ["PM", "AM"], "frequency": "1x/zi sau zilnic", "notes": "lasa 30s pe piele; daca usuca, alterneaza" },
+    "details": "Cleanser cu BHA pentru ten acneic si pori infundati. Ajuta la controlul sebumului si la reducerea punctelor negre. Potrivit pentru acnee vulgara si comedoane. Daca produce uscaciune, foloseste-l o data pe zi sau alterneaza cu un cleanser bland. SPF ziua este recomandat."
+  },
+  {
+    "name": "Cleanser Creamy Oat 200ml",
+    "priceRon": 47,
+    "category": "cleanser",
+    "skinTypes": ["sensibil", "uscat", "reactiv"],
+    "concerns": ["iritatie", "bariera afectata", "uscaciune", "roseata"],
+    "conditions": ["eczema (suport)", "dermatita atopica (suport)"],
+    "ingredients": ["ovaz coloidal", "beta-glucan (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "ideal cand pielea e sensibilizata; evita exfolianti puternici" },
+    "details": "Cleanser cremos cu ovaz coloidal, recomandat pentru piele sensibila si reactivă. Ajuta la calmare si sustine bariera pielii, fiind util ca suport in eczema/dermatita atopica. Curata fara a usca si este o optiune buna in perioade de iritatie."
+  },
+
+  {
+    "name": "Mist Hydrating 100ml",
+    "priceRon": 33,
+    "category": "mist",
+    "skinTypes": ["deshidratat", "normal", "uscat", "mixt"],
+    "concerns": ["hidratare", "disconfort", "refresh"],
+    "conditions": [],
+    "ingredients": ["glicerina", "panthenol (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "la nevoie", "notes": "excelent intre straturi; sigileaza cu crema" },
+    "details": "Spray hidratant pentru reimprospatarea pielii si sustinerea hidratarii, util mai ales in medii uscate. Recomandat pentru ten deshidratat si pentru confort pe parcursul zilei. Poate fi aplicat intre straturi sau peste machiaj (daca nu irita)."
+  },
+  {
+    "name": "Essence Snail Repair 100ml",
+    "priceRon": 76,
+    "category": "essence",
+    "skinTypes": ["normal", "mixt", "uscat"],
+    "concerns": ["regenerare", "urme post-acnee", "hidratare", "textura"],
+    "conditions": ["cicatrici post-acnee (suport)"],
+    "ingredients": ["mucina de melc"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "aplica dupa toner; compatibil cu majoritatea activilor" },
+    "details": "Essence cu mucina de melc pentru hidratare si regenerare, utila pentru urme post-acnee si textura neuniforma. Sustine confortul pielii si poate ajuta la aspectul de piele 'mai neteda' in timp. Se aplica dupa toner, urmat de serum si crema."
+  },
+  {
+    "name": "Ampoule Propolis 30ml",
+    "priceRon": 84,
+    "category": "ampoule",
+    "skinTypes": ["sensibil", "normal", "mixt"],
+    "concerns": ["calmare", "roseata", "inflamatie", "bariera"],
+    "conditions": ["piele inflamata", "acnee (suport)"],
+    "ingredients": ["propolis"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic sau la nevoie", "notes": "evita daca ai alergie la produse apicole" },
+    "details": "Ampoulo cu propolis pentru calmare si reducerea inflamatiei, potrivita pentru piele sensibila sau cu roseata. Poate sustine confortul si bariera pielii. Utila in perioade cu iritatie sau in rutina pentru acnee inflamatorie (suport)."
+  },
+  {
+    "name": "Ampoule Madecassoside 30ml",
+    "priceRon": 86,
+    "category": "ampoule",
+    "skinTypes": ["sensibil", "uscat", "deshidratat"],
+    "concerns": ["iritatie", "bariera afectata", "roseata", "calmare"],
+    "conditions": ["rozacee (suport)", "piele sensibilizata"],
+    "ingredients": ["madecassoside", "centella asiatica (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "excelent dupa activi; reduce disconfortul" },
+    "details": "Ampoulo calmanta cu madecassoside pentru reducerea iritatiei si sustinerea barierei. Recomandata pentru piele sensibila, cu roseata si reactivitate (suport pentru rozacee). Se integreaza usor in rutina zilnica si functioneaza bine alaturi de produse reparatoare."
+  },
+
+  {
+    "name": "Oil Squalane 30ml",
+    "priceRon": 58,
+    "category": "oil",
+    "skinTypes": ["uscat", "normal", "deshidratat"],
+    "concerns": ["sigilare hidratare", "uscaciune", "bariera"],
+    "conditions": [],
+    "ingredients": ["squalane"],
+    "usage": { "time": ["PM"], "frequency": "zilnic sau la nevoie", "notes": "2-3 picaturi peste crema sau amestecat in crema" },
+    "details": "Ulei de squalane pentru sigilarea hidratarii si reducerea uscaciunii. Potrivit pentru ten uscat/deshidratat si pentru sustinerea barierei pielii. Se foloseste in cantitate mica (2-3 picaturi), de obicei seara, peste crema hidratanta."
+  },
+  {
+    "name": "Oil Rosehip 30ml",
+    "priceRon": 62,
+    "category": "oil",
+    "skinTypes": ["normal", "uscat"],
+    "concerns": ["regenerare", "pete", "textura"],
+    "conditions": ["pete post-inflamatorii (suport)"],
+    "ingredients": ["ulei de macese"],
+    "usage": { "time": ["PM"], "frequency": "3-5 ori/saptamana", "notes": "2-3 picaturi; foloseste SPF dimineata" },
+    "details": "Ulei de macese pentru regenerare si sustinerea aspectului uniform al pielii. Poate ajuta in timp la aspectul petelor post-inflamatorii (suport) si la textura. Se foloseste seara, in cantitate mica, peste crema. Protectia solara ziua sustine rezultatele."
+  },
+  {
+    "name": "Gel Aloe 99% 250ml",
+    "priceRon": 28,
+    "category": "soothing-gel",
+    "skinTypes": ["sensibil", "normal", "mixt"],
+    "concerns": ["calmare", "iritatie", "dupa soare", "roseata"],
+    "conditions": ["arsuri solare usoare (suport)", "piele iritata"],
+    "ingredients": ["aloe vera"],
+    "usage": { "time": ["AM", "PM"], "frequency": "la nevoie", "notes": "aplica strat subtire; poate fi folosit si pe corp" },
+    "details": "Gel calmant cu aloe vera pentru confort imediat in piele iritata, cu roseata sau dupa soare. Util pentru arsuri solare usoare (suport) si pentru hidratare rapida. Poate fi folosit pe fata sau corp. Daca pielea este foarte sensibila, testeaza pe o zona mica."
+  },
+  {
+    "name": "Hand Cream Barrier 50ml",
+    "priceRon": 18,
+    "category": "body-care",
+    "skinTypes": ["toate"],
+    "concerns": ["maini uscate", "bariera", "iritatie"],
+    "conditions": ["dermatita de maini (suport)"],
+    "ingredients": ["ceramide (suport)", "glicerina"],
+    "usage": { "time": ["AM", "PM"], "frequency": "la nevoie", "notes": "aplica dupa spalare; util iarna" },
+    "details": "Crema de maini pentru repararea barierei, utila pentru maini uscate si crapate, mai ales iarna sau dupa spalari frecvente. Poate sustine confortul in dermatita de maini (suport). Aplica ori de cate ori este nevoie, in special dupa spalare."
+  },
+  {
+    "name": "Body Lotion Urea 10% 400ml",
+    "priceRon": 45,
+    "category": "body-care",
+    "skinTypes": ["uscat", "foarte uscat"],
+    "concerns": ["piele aspra", "hidratare corp", "keratoza pilaris (suport)"],
+    "conditions": ["keratoza pilaris (suport)"],
+    "ingredients": ["uree 10%"],
+    "usage": { "time": ["PM", "AM"], "frequency": "zilnic", "notes": "aplica pe piele usor umeda; evita pe piele crapata/iritata" },
+    "details": "Lotiune de corp cu uree 10% pentru hidratare si netezirea pielii aspre. Utila ca suport pentru keratoza pilaris ('piele de gaina') si zone uscate (coate, genunchi). Poate intepa pe piele iritata, deci foloseste cu prudenta. Aplicare zilnica pentru rezultate vizibile."
+  },
+
+  {
+    "name": "Body Wash Gentle 500ml",
+    "priceRon": 34,
+    "category": "body-care",
+    "skinTypes": ["sensibil", "uscat", "normal"],
+    "concerns": ["curatare blanda", "uscaciune", "sensibilitate"],
+    "conditions": ["eczema (suport)", "dermatita atopica (suport)"],
+    "ingredients": ["surfactanti blanzi", "glicerina (suport)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "zilnic", "notes": "evita apa fierbinte; hidrateaza corpul dupa dus" },
+    "details": "Gel de dus bland, potrivit pentru piele sensibila si uscata, cu tendinta atopica. Ajuta la curatare fara a agresa bariera pielii. Recomandat ca suport in eczema/dermatita atopica. Pentru confort, foloseste apa calduta si aplica lotiune hidratanta dupa dus."
+  },
+
+  {
+    "name": "Mask Soothing Aloe 75ml",
+    "priceRon": 41,
+    "category": "mask",
+    "skinTypes": ["sensibil", "normal", "mixt"],
+    "concerns": ["calmare", "roseata", "iritatie", "dupa soare"],
+    "conditions": ["piele iritata"],
+    "ingredients": ["aloe vera", "pantenol (suport)"],
+    "usage": { "time": ["PM"], "frequency": "la nevoie", "notes": "foloseste cand simti pielea incalzita/iritata" },
+    "details": "Masca calmanta pentru episoade de iritatie sau roseata, utila dupa expunere la soare sau dupa folosirea de activi iritanti. Sustine confortul pielii si reduce senzatia de arsura."
+  },
+
+  {
+    "name": "Cleanser Anti-Acne Salicylic 150ml",
+    "priceRon": 49,
+    "category": "cleanser",
+    "skinTypes": ["gras", "mixt"],
+    "concerns": ["acnee", "pori", "puncte negre", "sebum"],
+    "conditions": ["acnee vulgara", "comedoane"],
+    "ingredients": ["acid salicilic (BHA)"],
+    "usage": { "time": ["AM", "PM"], "frequency": "1x/zi", "notes": "daca usuca, redu frecventa si hidrateaza bine" },
+    "details": "Cleanser cu BHA pentru ten acneic, pori incarcati si puncte negre. Sustine controlul sebumului si ajuta la prevenirea comedoanelor. Foloseste cu hidratare buna si SPF."
+  }
+]
